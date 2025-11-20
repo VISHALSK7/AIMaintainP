@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "992675659972",
+    "project_id": "aimaintain-cdd4a",
+    "storage_bucket": "aimaintain-cdd4a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:992675659972:android:81c20a442d200f473cc991",
+        "android_client_info": {
+          "package_name": "com.example.aimaintain_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHOS1Zo3WmKlOTjNHcvhQFqpqWwKe69UY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

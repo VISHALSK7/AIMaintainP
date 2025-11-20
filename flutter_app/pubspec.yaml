@@ -1,0 +1,54 @@
+name: aimaintain
+description: "AIMaintain+ - Predictive Maintenance App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Firebase
+  firebase_core: ^3.7.0
+  firebase_auth: ^5.3.2
+
+
+  # File handling
+  image_picker: ^1.0.4
+  file_picker: ^8.0.0
+  path: ^1.8.3
+
+  # HTTP calls
+  http: ^1.2.0
+
+  # UI & Animations
+  cupertino_icons: ^1.0.8
+  animated_text_kit: ^4.2.2
+  google_fonts: ^6.1.0
+  lottie: ^3.0.0
+
+  # Charts
+  fl_chart: ^0.64.0
+
+  # State management
+  provider: ^6.0.5
+
+  # JSON viewer
+  flutter_json_view: ^1.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/icons/
+    - assets/images/
+    - assets/animations/
